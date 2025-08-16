@@ -1,0 +1,107 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: #ffefef;
+}
+
+/* Cards Section */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  text-align: center;
+  background: white;
+  border-radius: 15px;
+  padding: 10px;
+  text-decoration: none;
+  color: black;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* Dessert Sections (merged styles + animation) */
+.dessert {
+  padding: 40px 20px;
+  text-align: center;
+  background: #fff8f0;
+  margin: 20px 0;
+  border-radius: 15px;
+
+  /* Animation properties */
+  opacity: 0;
+  animation: fadeInUp 1s ease forwards;
+}
+
+.dessert img {
+  width: 250px;
+  border-radius: 12px;
+  margin: 15px 0;
+}
+
+.dessert ul {
+  list-style-type: square;
+  margin: 10px auto;
+  display: inline-block;
+  text-align: left;
+}
+
+/* Back button */
+.back {
+  display: inline-block;
+  margin-top: 15px;
+  text-decoration: none;
+  background: #ff6f61;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.back:hover {
+  background: #e85c50;
+}
+
+/* Animation Keyframes */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Stagger animations */
+#cake { animation-delay: 0.2s; }
+#gulab { animation-delay: 0.4s; }
+#icecream { animation-delay: 0.6s; }
+#kalakhand { animation-delay: 0.8s; }
